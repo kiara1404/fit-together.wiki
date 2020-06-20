@@ -1,3 +1,0 @@
-Job stories
-Styleguide 
-Wireflow
