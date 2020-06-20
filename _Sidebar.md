@@ -6,9 +6,9 @@ ___
 
 # Features
 ___
-[Update profile]https://github.com/kiara1404/fit-together/wiki/Update-profile 
+[Update profile](https://github.com/kiara1404/fit-together/wiki/Update-profile) 
 [Filter](https://github.com/kiara1404/fit-together/wiki/Filter)   
-[Message User](https://github.com/kiara1404/fit-together/wiki/Message User) 
+[Message user](https://github.com/kiara1404/fit-together/wiki/Message user) 
 
 # Code conventions
 ___
